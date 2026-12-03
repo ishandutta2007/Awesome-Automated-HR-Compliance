@@ -132,20 +132,13 @@ A curated list of the best open-source automated HR compliance software, Governa
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Rippling Automated Compliance](https://rippling.com) - Unified workforce platform automatically monitoring federal, state, and local HR compliance, minimum wage laws, tax registrations, harassment training, and day-one IT/HR offboarding.
-
-* [Vanta](https://vanta.com) - Automated security and compliance trust management platform streamlining SOC 2, ISO 27001, HIPAA, and GDPR with automated employee onboarding/offboarding checks, background checks, and policy acceptance.
-
-* [Drata](https://drata.com) - Continuous security and compliance automation platform integrating with HRIS and MDM tools to automatically track employee security training, device compliance, and access reviews.
-
-* [Secureframe](https://secureframe.com) - End-to-end security, privacy, and AI compliance automation platform featuring built-in employee security awareness training, policy management, and HRIS personnel sync.
-
-* [Sprinto](https://sprinto.com) - Automated compliance platform built for cloud companies to continuously monitor staff onboarding, access revocation, policy sign-offs, and SOC 2/ISO 27001 readiness.
-
-* [SixFifty](https://sixfifty.com) - Legal-tech HR compliance platform combining employment law expertise with automation to generate multi-state employee handbooks, policies, and hiring documents.
-
-* [Mineral (Mitratech)](https://trustmineral.com) - HR and compliance platform for SMBs offering personalized Smart Employee Handbooks, live HR advisor support, compliance alerts, and workplace safety training.
-
-* [OneTrust](https://onetrust.com) - Enterprise trust intelligence platform managing employee privacy compliance (GDPR/CCPA), ethics & whistleblowing hotlines, policy management, and third-party risk.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Rippling Automated Compliance](https://rippling.com) | Unified workforce platform automatically monitoring federal, state, and local HR compliance, minimum wage laws, tax registrations, harassment training, and day-one IT/HR offboarding. | Starts at **$8/user/month** (base platform; additional per-user fees per module) | No self-serve free tier or public free trial; requires a sales-guided demo (occasional targeted startup promos) | **$16.8B** valuation ($1B+ ARR) |
+| [OneTrust](https://onetrust.com) | Enterprise trust intelligence platform managing employee privacy compliance (GDPR/CCPA), ethics & whistleblowing hotlines, policy management, and third-party risk. | Starts at **~$10,000/year** (modular enterprise minimum) | No free tier or self-serve free trial for core platform; requires sales demo/consultation (offers limited standalone free web tools) | **$4.5B** valuation ($550M+ ARR) |
+| [Vanta](https://vanta.com) | Automated security and compliance trust management platform streamlining SOC 2, ISO 27001, HIPAA, and GDPR with automated employee onboarding/offboarding checks, background checks, and policy acceptance. | Starts at **~$7,500–$14,000/year** (Essentials tier, 1–20 employees, single framework) | No permanent free tier; **5–7 day** guided production trial available only via sales demo request | **$4.15B** valuation ($300M+ ARR) |
+| [Drata](https://drata.com) | Continuous security and compliance automation platform integrating with HRIS and MDM tools to automatically track employee security training, device compliance, and access reviews. | Starts at **~$7,500–$15,000/year** (Foundation tier, <50 employees, 1 framework) | No self-serve free tier or standard free trial; requires scoped sales demo / formal proof-of-concept | **$2.0B** valuation (~$30M+ ARR at Series C) |
+| [Mineral (Mitratech)](https://trustmineral.com) | HR and compliance platform for SMBs offering personalized Smart Employee Handbooks, live HR advisor support, compliance alerts, and workplace safety training. | Custom quote (often bundled via payroll providers, PEOs, or insurance brokers) | No direct free tier or self-serve free trial; complimentary access only when bundled by a partner/broker | **$1.55B** parent (Mitratech) valuation ($220M–$330M est. revenue) |
+| [Secureframe](https://secureframe.com) | End-to-end security, privacy, and AI compliance automation platform featuring built-in employee security awareness training, policy management, and HRIS personnel sync. | Starts at **$7,500/year** (Fundamentals tier, single framework) | No self-serve free tier or free trial; access via live sales demo or guided proof-of-concept | **~$100M+** total funding (private; est. hundreds of millions valuation) |
+| [Sprinto](https://sprinto.com) | Automated compliance platform built for cloud companies to continuously monitor staff onboarding, access revocation, policy sign-offs, and SOC 2/ISO 27001 readiness. | Starts at **~$4,000–$8,000/year** (Foundation tier, single framework) | No free tier or self-serve free trial; requires personalized sales demo | **$80M–$100M+** est. valuation (~$38M est. ARR) |
+| [SixFifty](https://sixfifty.com) | Legal-tech HR compliance platform combining employment law expertise with automation to generate multi-state employee handbooks, policies, and hiring documents. | Starts at **$56/month** (~$675/year billed annually, up to 100 employees, 1 state) | **7-day free trial** with product demo access | **~$12.6M** est. annual revenue (acquired by Paychex) |
